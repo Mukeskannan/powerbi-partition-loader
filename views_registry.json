@@ -1,0 +1,58 @@
+[
+  {
+    "schema": "dbo",
+    "view": "vw_SubjectEncounter",
+    "strategy": "date",
+    "dateColumn": "EncounterDTTM",
+    "targetRows": 200000
+  },
+  {
+    "schema": "dbo",
+    "view": "vw_SubjectBillDetails",
+    "strategy": "date",
+    "dateColumn": "BillDetailDTTM",
+    "targetRows": 200000
+  },
+  {
+    "schema": "dbo",
+    "view": "vw_OrderList",
+    "strategy": "date",
+    "dateColumn": "CreatedOn",
+    "targetRows": 200000
+  },
+  {
+    "schema": "dbo",
+    "view": "DIMOrderList",
+    "strategy": "date",
+    "dateColumn": "CreatedOn",
+    "targetRows": 200000
+  },
+  {
+    "schema": "dbo",
+    "view": "DIMBillPayment",
+    "strategy": "date",
+    "dateColumn": "BillDTTM",
+    "targetRows": 200000
+  },
+  {
+    "schema": "dbo",
+    "view": "DIMOrders",
+    "strategy": "date",
+    "dateColumn": "CreatedOn",
+    "targetRows": 200000
+  },
+  {
+    "schema": "dbo",
+    "view": "vw_ItemTransactions",
+    "strategy": "single",
+    "dateColumn": null,
+    "targetRows": 200000
+  },
+  {
+    "schema": "dbo",
+    "view": "vw_PowerBI_TATStatus",
+    "strategy": "date",
+    "dateColumn": "EncounterDTTM",
+    "targetRows": 200000
+  }
+]

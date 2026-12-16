@@ -1,0 +1,9 @@
+bin/
+obj/
+logs/
+__pycache__/
+*.pyc
+*.log
+*.csv
+*.pbix
+configs/

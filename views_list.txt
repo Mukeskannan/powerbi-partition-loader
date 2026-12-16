@@ -1,0 +1,8 @@
+vw_SubjectEncounter
+vw_SubjectBillDetails
+vw_PowerBI_TATStatus
+vw_OrderList
+DIMOrderList
+DIMBillPayment
+DIMOrders
+vw_ItemTransactions
