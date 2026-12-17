@@ -54,5 +54,12 @@
     "strategy": "date",
     "dateColumn": "EncounterDTTM",
     "targetRows": 200000
+  },
+  {
+    "schema": "dbo",
+    "view": "vw_SubjectBill",
+    "strategy": "date",
+    "dateColumn": "BillDTTM",
+    "targetRows": 200000
   }
 ]

@@ -6,3 +6,5 @@ DIMOrderList
 DIMBillPayment
 DIMOrders
 vw_ItemTransactions
+vw_SubjectBill
+
